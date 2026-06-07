@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TikTok Analytics – Informazioni legali</title>
+  <style>
+    :root { --fg:#161823; --muted:#5b5d6b; --accent:#fe2c55; --bg:#ffffff; --card:#f7f8fa; }
+    * { box-sizing: border-box; }
+    body { font-family: -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+           color: var(--fg); background: var(--bg); margin: 0; line-height: 1.6; }
+    .wrap { max-width: 760px; margin: 0 auto; padding: 48px 20px; }
+    h1 { font-size: 1.9rem; margin-bottom: .25rem; }
+    p.sub { color: var(--muted); margin-top: 0; }
+    .cards { display: grid; gap: 16px; margin-top: 32px; }
+    a.card { display: block; text-decoration: none; color: inherit; background: var(--card);
+             border: 1px solid #eceef1; border-radius: 14px; padding: 22px 24px; transition: .15s; }
+    a.card:hover { border-color: var(--accent); transform: translateY(-2px); }
+    a.card h2 { margin: 0 0 4px; font-size: 1.15rem; }
+    a.card span { color: var(--muted); font-size: .95rem; }
+    footer { margin-top: 40px; color: var(--muted); font-size: .85rem; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>TikTok Analytics</h1>
+    <p class="sub">Applicazione desktop personale per visualizzare le statistiche del proprio account TikTok.</p>
+
+    <div class="cards">
+      <a class="card" href="privacy.html">
+        <h2>Informativa sulla privacy &rarr;</h2>
+        <span>Come l'applicazione tratta i dati del tuo account.</span>
+      </a>
+      <a class="card" href="termini.html">
+        <h2>Termini di servizio &rarr;</h2>
+        <span>Condizioni d'uso dell'applicazione.</span>
+      </a>
+    </div>
+
+    <footer>
+      &copy; <span id="y"></span> tech4samu · Contatto: tech4samu@gmail.com
+    </footer>
+  </div>
+  <script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+</body>
+</html>
